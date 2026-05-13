@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="794" viewBox="0 0 864 794" role="img" aria-labelledby="title desc">
+  <title id="title">Design selection scoring matrix</title>
+  <desc id="desc">A weighted scoring matrix comparing physical signage, digital app, and hybrid system options.</desc>
+  <rect width="864" height="794" fill="#f4f2ec"/>
+  <style>
+    .head { fill: #101010; font: 600 16px Inter, Arial, sans-serif; }
+    .sub { fill: #191919; font: 400 14px Inter, Arial, sans-serif; }
+    .section { fill: #5f6a62; font: 500 13px Inter, Arial, sans-serif; letter-spacing: 1px; }
+    .label { fill: #14231d; font: 700 14px Inter, Arial, sans-serif; }
+    .score { fill: #2f7d32; font: 800 16px Inter, Arial, sans-serif; }
+    .pill { fill: #dcefc9; }
+    .pillText { fill: #245b28; font: 700 12px Inter, Arial, sans-serif; }
+    .grid { stroke: #d5d0c7; stroke-width: 1; }
+    .darkGrid { stroke: #d8d1c5; stroke-width: 1; }
+  </style>
+
+  <g>
+    <rect x="0" y="0" width="864" height="112" fill="#f4f2ec"/>
+    <line class="grid" x1="199" y1="0" x2="199" y2="794"/>
+    <line class="grid" x1="285" y1="0" x2="285" y2="794"/>
+    <line class="grid" x1="373" y1="0" x2="373" y2="794"/>
+    <line class="grid" x1="478" y1="0" x2="478" y2="794"/>
+    <line class="grid" x1="565" y1="0" x2="565" y2="794"/>
+    <line class="grid" x1="670" y1="0" x2="670" y2="794"/>
+    <line class="grid" x1="756" y1="0" x2="756" y2="794"/>
+    <line class="grid" x1="863" y1="0" x2="863" y2="794"/>
+    <line class="grid" x1="0" y1="112" x2="864" y2="112"/>
+
+    <text class="head" x="16" y="63">Design criterion</text>
+    <text class="head" x="215" y="63">Weight</text>
+    <text class="head" x="328" y="31" text-anchor="middle">Option</text>
+    <text class="head" x="328" y="52" text-anchor="middle">1</text>
+    <text class="sub" x="328" y="74" text-anchor="middle">Physical</text>
+    <text class="sub" x="328" y="96" text-anchor="middle">signage</text>
+    <text class="head" x="425" y="63" text-anchor="middle">Weighted</text>
+    <text class="head" x="522" y="31" text-anchor="middle">Option</text>
+    <text class="head" x="522" y="52" text-anchor="middle">2</text>
+    <text class="sub" x="522" y="74" text-anchor="middle">Digital</text>
+    <text class="sub" x="522" y="96" text-anchor="middle">app</text>
+    <text class="head" x="617" y="63" text-anchor="middle">Weighted</text>
+    <text class="head" x="714" y="31" text-anchor="middle">Option</text>
+    <text class="head" x="714" y="52" text-anchor="middle">3</text>
+    <text class="sub" x="714" y="74" text-anchor="middle">Hybrid</text>
+    <text class="sub" x="714" y="96" text-anchor="middle">system</text>
+    <text class="head" x="810" y="63" text-anchor="middle">Weighted</text>
+  </g>
+
+  <rect x="0" y="112" width="864" height="33" fill="#f4f2ec"/>
+  <text class="section" x="432" y="134" text-anchor="middle">FUNCTIONALITY</text>
+  <rect x="0" y="145" width="864" height="172" fill="#fffdf7"/>
+  <line class="darkGrid" x1="0" y1="230" x2="864" y2="230"/>
+  <text class="label" x="15" y="175">Reliability in</text>
+  <text class="label" x="15" y="196">remote/low-</text>
+  <text class="label" x="15" y="217">connectivity areas</text>
+  <text class="label" x="15" y="262">Depth and clarity of</text>
+  <text class="label" x="15" y="283">visitor information</text>
+  <text class="label" x="15" y="304">provided</text>
+  <text class="score" x="810" y="197" text-anchor="middle">25</text>
+  <text class="score" x="810" y="283" text-anchor="middle">16</text>
+
+  <rect x="0" y="317" width="864" height="36" fill="#f4f2ec"/>
+  <text class="section" x="432" y="340" text-anchor="middle">CULTURAL &amp; COMMUNITY ALIGNMENT</text>
+  <rect x="0" y="353" width="864" height="85" fill="#eef5ea"/>
+  <text class="label" x="15" y="380">Ability to protect</text>
+  <text class="label" x="15" y="401">sensitive cultural</text>
+  <text class="label" x="15" y="422">information</text>
+  <text class="score" x="810" y="403" text-anchor="middle">20</text>
+
+  <rect x="0" y="438" width="864" height="34" fill="#f4f2ec"/>
+  <text class="section" x="432" y="460" text-anchor="middle">OPERATIONAL CONSIDERATIONS</text>
+  <rect x="0" y="472" width="864" height="132" fill="#fffdf7"/>
+  <line class="darkGrid" x1="0" y1="537" x2="864" y2="537"/>
+  <text class="label" x="15" y="502">Ease of maintenance</text>
+  <text class="label" x="15" y="523">and content updates</text>
+  <text class="label" x="15" y="568">Reduction of ranger</text>
+  <text class="label" x="15" y="589">workload</text>
+  <text class="score" x="810" y="516" text-anchor="middle">12</text>
+  <text class="score" x="810" y="582" text-anchor="middle">8</text>
+
+  <rect x="0" y="604" width="864" height="33" fill="#f4f2ec"/>
+  <text class="section" x="432" y="626" text-anchor="middle">ACCESSIBILITY</text>
+  <rect x="0" y="637" width="864" height="87" fill="#eef5ea"/>
+  <text class="label" x="15" y="666">Accessibility for all</text>
+  <text class="label" x="15" y="687">visitor types (no device</text>
+  <text class="label" x="15" y="708">required)</text>
+  <text class="score" x="425" y="689" text-anchor="middle">10</text>
+  <text class="score" x="810" y="689" text-anchor="middle">8</text>
+
+  <rect x="0" y="724" width="864" height="70" fill="#fffdf7"/>
+  <line class="darkGrid" x1="0" y1="724" x2="864" y2="724"/>
+  <text class="label" x="15" y="765">Total weighted score</text>
+  <text class="score" x="720" y="765" text-anchor="middle">89 / 100</text>
+  <rect class="pill" x="766" y="748" width="79" height="24" rx="8"/>
+  <text class="pillText" x="806" y="765" text-anchor="middle">Selected</text>
+</svg>
